@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Login</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(120deg,#4e73df,#224abe);
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.card{
+background:white;
+padding:40px;
+width:350px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#4e73df;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2e59d9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Student Management System</h2>
+
+<form action="/login" method="post">
+
+<input name="username" placeholder="Username">
+
+<input type="password" name="password" placeholder="Password">
+
+<button>Login</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

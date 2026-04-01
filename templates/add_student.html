@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Add Student</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#3498db,#6dd5fa);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Card */
+
+.card{
+width:420px;
+background:white;
+padding:35px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+h2{
+margin-bottom:20px;
+color:#333;
+}
+
+/* Inputs */
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+font-size:14px;
+}
+
+/* Buttons */
+
+button{
+width:100%;
+padding:12px;
+margin-top:10px;
+background:#3498db;
+color:white;
+border:none;
+border-radius:6px;
+font-size:15px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+/* Back Button */
+
+.back{
+margin-top:15px;
+display:block;
+text-decoration:none;
+color:#3498db;
+font-weight:bold;
+}
+
+.back:hover{
+text-decoration:underline;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Add Student</h2>
+
+<form method="POST">
+
+<input name="name" placeholder="Student Name" required>
+
+<input name="dept" placeholder="Department" required>
+
+<input name="attendance" placeholder="Attendance %" required>
+
+<input name="marks" type="number" placeholder="Marks" required>
+
+<button type="submit">Add Student</button>
+
+</form>
+
+<a class="back" href="/dashboard">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

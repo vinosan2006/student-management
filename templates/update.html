@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Update Student</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6f9;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+background:white;
+padding:40px;
+width:400px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#3498db;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Update Student</h2>
+
+<form method="POST">
+
+<input name="name" value="{{student.name}}">
+
+<input name="dept" value="{{student.dept}}">
+
+<input name="attendance" value="{{student.attendance}}">
+
+<input name="marks" value="{{student.marks}}">
+
+<button>Update</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
